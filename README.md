@@ -105,3 +105,4 @@ JWT-based authentication with Bearer token stored in localStorage.
 - `/wallet` - Wallet management (protected)
 - `/reports` - User reports (protected)
 - `/admin` - Admin panel (protected, admin only)
+# DocShare
